@@ -1,0 +1,48 @@
+body{
+    background-color: greenyellow;
+}
+.caja1{
+    background-color: yellow;
+    padding: 10px;
+    margin: 10px;
+}
+.caja2{
+    background-color: yellow;
+    padding: 10px;
+    margin: 10px;
+}
+.caja3{
+    background-color: yellow;
+    padding: 10px;
+    margin: 10px;
+}
+.caja1-1{
+    background-color: aqua;
+    padding: 10px;
+    margin: 10px;
+}
+.caja2-1{
+    background-color: aquamarine;
+    padding: 10px;
+    margin: 10px;
+}
+.caja2-2{
+    background-color: azure;
+    padding: 10px;
+    margin: 10px;
+}
+.caja2-3{
+    background-color: wheat;
+    padding: 10px;
+    margin: 10px;
+}
+.caja2-4{
+    background-color: rgb(132, 187, 236);
+    padding: 10px;
+    margin: 10px;
+}
+.caja2-5{
+    background-color: rgb(179, 245, 211);
+    padding: 10px;
+    margin: 10px;
+}
